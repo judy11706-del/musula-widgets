@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-22T11:45:53.605Z",
- "total": 67,
+ "updated": "2026-12-23T11:37:59.376Z",
+ "total": 68,
  "average": 5,
  "reviewUrl": "https://g.page/r/Cf5uJtnW89xyEBM/review",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205a1FreERabkU1VVdSb2QweHlYMVo2V0ZaUFRVRRAB",
+   "name": "Ireneusz Buczek",
+   "avatar": "https://lh3.googleusercontent.com/a/ACg8ocJ_mWU-mks3iKtu6U5jKyUymtMifBqTGvFlX7Td6KbXjFSLGg=s64-c-rp-mo-br100",
+   "rating": 5,
+   "text": "",
+   "date": 1797986239567,
+   "reply": null
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCWFpUWnZlREYzZWxSdmJEQktVWEI2UkRnNFFuYxAB",
    "name": "Tomasz Skiba",
